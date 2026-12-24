@@ -53,6 +53,7 @@ shooterSpeed = 0.65
 rollerSpeed = 1
 agitatorSpeed = 0.3
 indexerSpeed = 1
+shooterIdleSpeed = 0.1
 
 bangBangTargetRPM = 3782
 shotRPM = 3700
